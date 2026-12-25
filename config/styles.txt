@@ -1,0 +1,243 @@
+*
+
+INVERT
+.jfk-bubble.gtx-bubble
+.captcheck_answer_label > input + img
+span#closed_text > img[src^="https://www.gstatic.com/images/branding/googlelogo"]
+span[data-href^="https://www.hcaptcha.com/"] > #icon
+img.Wirisformula
+a[data-testid="headerMediumLogo"]>svg
+.d2l-navigation-link-image-container
+.d2l-iframe-loading-container
+
+CSS
+.vimvixen-hint {
+    background-color: ${#ffd76e} !important;
+    border-color: ${#c59d00} !important;
+    color: ${#302505} !important;
+}
+#vimvixen-console-frame {
+    color-scheme: light !important;
+}
+::placeholder {
+    opacity: 0.5 !important;
+}
+#edge-translate-panel-body,
+.MuiTypography-body1,
+.nfe-quote-text {
+    color: var(--dm-neutral-text) !important;
+}
+gr-main-header {
+    background-color: ${lightblue} !important;
+}
+.tou-z65h9k,
+.tou-mignzq,
+.tou-1b6i2ox,
+.tou-lnqlqk {
+    background-color: var(--dm-neutral-background) !important;
+}
+.tou-75mvi {
+    background-color: ${rgb(207, 236, 245)} !important;
+}
+.tou-ta9e87,
+.tou-1w3fhi0,
+.tou-1b8t2us,
+.tou-py7lfi,
+.tou-1lpmd9d,
+.tou-1frrtv8,
+.tou-17ezmgn {
+    background-color: ${rgb(245, 245, 245)} !important;
+}
+.tou-uknfeu {
+    background-color: ${rgb(250, 237, 218)} !important;
+}
+.tou-6i3zyv {
+    background-color: ${rgb(133, 195, 216)} !important;
+}
+div.mermaid-viewer-control-panel .btn {
+    background-color: var(--dm-neutral-background);
+    fill: var(--dm-neutral-text);
+}
+svg g rect.er {
+    fill: var(--dm-neutral-background) !important;
+}
+svg g rect.er.entityBox {
+    fill: var(--dm-neutral-background) !important;
+}
+svg g rect.er.attributeBoxOdd {
+    fill: var(--dm-neutral-background) !important;
+}
+svg g rect.er.attributeBoxEven {
+    fill: var(--dm-selection-background);
+    fill-opacity: 0.8 !important;
+}
+svg rect.er.relationshipLabelBox {
+    fill: var(--dm-neutral-background) !important;
+}
+svg g g.nodes rect,
+svg g g.nodes polygon {
+    fill: var(--dm-neutral-background) !important;
+}
+svg g rect.task {
+    fill: var(--dm-selection-background) !important;
+}
+svg line.messageLine0,
+svg line.messageLine1 {
+    stroke: var(--dm-neutral-text) !important;
+}
+div.mermaid .actor {
+    fill: var(--dm-neutral-background) !important;
+}
+mitid-authenticators-code-app > .code-app-container {
+    background-color: white !important;
+    padding-top: 1rem;
+}
+iframe#unpaywall[src$="unpaywall.html"] {
+    color-scheme: light !important;
+}
+select option {
+    background-color: var(--dm-neutral-background) !important;
+}
+body#tumblr {
+    --dm-bg--secondary-accent: 31, 32, 34 !important;
+    --dm-bg--white: 23, 23, 23 !important;
+    --dm-text--black: 228, 224, 218 !important;
+}
+:host {
+    --d2l-border-color: var(--dm-bg--d2l-color-gypsum) !important;
+    --d2l-button-icon-background-color-hover: var(--dm-bg--d2l-color-gypsum) !important;
+    --d2l-color-ferrite: var(--dm-neutral-text) !important;
+    --d2l-color-sylvite: var(--dm-bg--d2l-color-sylvite) !important;
+    --d2l-dropdown-background-color: var(--dm-neutral-background) !important;
+    --d2l-dropdown-border-color: var(--dm-border--d2l-color-mica) !important;
+    --d2l-input-backgroud-color: var(--dm-neutral-background) !important;
+    --d2l-menu-border-color: var(--dm-bg--d2l-color-gypsum) !important;
+    --d2l-tooltip-background-color: var(--dm-neutral-background) !important;
+    --d2l-tooltip-border-color: var(--dm-bg--d2l-color-gypsum) !important;
+}
+:host([_floating]) .d2l-floating-buttons-container {
+    background-color: var(--dm-neutral-background) !important;
+    border-top-color: var(--dm-border--d2l-color-mica) !important;
+    opacity: 0.88 !important;
+}
+d2l-card {
+    background: var(--dm-neutral-background) !important;
+    border-color: var(--dm-border--d2l-color-gypsum) !important;
+}
+d2l-dropdown-content > div,
+d2l-menu-item {
+    background-color: var(--dm-neutral-background) !important;
+    border-radius: 10px !important;
+}
+d2l-empty-state-simple {
+    border-color: var(--dm-bg--d2l-color-gypsum) !important;
+}
+.d2l-button-filter > ul > li > a.vui-button {
+    border-color: var(--dm-border--d2l-color-mica) !important;
+}
+.d2l-label-text:has(.d2l-button-subtle-content):hover,
+.d2l-label-text:has(.d2l-button-subtle-content):focus,
+.d2l-label-text:has(.d2l-button-subtle-content):active {
+    background-color: var(--dm-bg--d2l-color-gypsum) !important;
+}
+.d2l-navigation-centerer {
+    color: inherit !important;
+}
+.d2l-tabs-layout {
+    border-color: var(--dm-border--d2l-color-gypsum) !important;
+}
+.d2l-input,
+.d2l-calendar-date,
+.d2l-htmleditor-container {
+    background-color: var(--dm-neutral-background) !important;
+}
+.d2l-collapsible-panel {
+    border: 1px solid var(--dm-border--d2l-color-mica) !important;
+    border-radius: 0.4rem !important;
+}
+.d2l-collapsible-panel-divider {
+    border-bottom: 1px solid var(--dm-border--d2l-color-mica) !important;
+}
+.d2l-w2d-flex {
+    border-bottom: 2px solid var(--dm-border--d2l-color-mica) !important;
+}
+.d2l-collapsible-panel scrolled,
+.d2l-collapsible-panel-header,
+.d2l-w2d-collection-fixed {
+    background-color: var(--dm-neutral-background) !important;
+}
+.d2l-loading-spinner-bg {
+    fill: var(--dm-bg--d2l-color-gypsum) !important;
+}
+.d2l-loading-spinner-bg-stroke {
+    stroke: var(--dm-border--d2l-color-mica) !important;
+}
+.d2l-loading-spinner-wrapper svg path,
+.d2l-loading-spinner-wrapper svg circle {
+    fill: var(--dm-neutral-background) !important;
+}
+
+IGNORE INLINE STYLE
+.sr-wrapper *
+.sr-reader *
+.diigoHighlight
+
+================================
+
+
+codeforces.com
+
+INVERT
+#userActivityGraph rect[data-items=""]
+.delete-resource-link
+.action-link img
+.non-decorated img[src$="tablesorter-bg.gif"]
+.tex-formula
+
+CSS
+.datatable,
+.datatable > div,
+.roundbox {
+    border-radius: 6px;
+}
+.lt,
+.rt,
+.lb,
+.rb,
+.ilt,
+.irt,
+.roundbox-lt,
+.roundbox-rt,
+.roundbox-lb,
+.roundbox-rb {
+    display: none;
+}
+.backLava,
+.leftLava {
+    border-radius: 4.5px;
+}
+.backLava,
+.leftLava,
+.bottomLava,
+.cornerLava {
+    background: ${#BEBEBE} !important;
+}
+.sidebar-menu ul li {
+    border-color: transparent !important;
+}
+.highlighted-row td,
+.highlighted-row th {
+    background-color: ${rgb(195, 205, 215)} !important;
+}
+#footer img[alt="TON"] {
+    border-radius: 50%;
+}
+.cfpp-navbar-item > a {
+    color: var(--dm-neutral-text) !important;
+}
+
+IGNORE INLINE STYLE
+#userActivityGraph rect
+
+
+================================

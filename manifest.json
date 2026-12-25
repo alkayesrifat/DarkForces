@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "DarkForces",
+  "version": "1.0.0",
+  "description": "Dark mode exclusively for Codeforces.",
+  "minimum_chrome_version": "111.0",
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "action": {
+    "default_title": "DarkForces",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png",
+      "300": "icons/icon-300.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png",
+    "300": "icons/icon-300.png"
+  },
+  "permissions": ["alarms", "scripting", "storage"],
+  "host_permissions": ["*://codeforces.com/*", "*://*.codeforces.com/*"],
+  "web_accessible_resources": [
+    {
+      "resources": ["js/proxy.js", "icons/logo.png", "icons/Telegram_logo.svg"],
+      "matches": ["*://codeforces.com/*", "*://*.codeforces.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://codeforces.com/*", "*://*.codeforces.com/*"],
+      "js": ["js/logo.js"],
+      "run_at": "document_start",
+      "all_frames": false,
+      "css": ["css/early.css"]
+    },
+    {
+      "matches": ["*://codeforces.com/*", "*://*.codeforces.com/*"],
+      "js": ["js/proxy.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["*://codeforces.com/*", "*://*.codeforces.com/*"],
+      "js": ["js/fb.js", "js/content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "ISOLATED"
+    }
+  ]
+}
